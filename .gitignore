@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+data/feedback.json
+data/feedback.json.corrupt-*
+exports/
